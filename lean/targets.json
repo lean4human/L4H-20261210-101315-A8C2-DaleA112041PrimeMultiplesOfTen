@@ -24,6 +24,30 @@
           "value": "猜想给出了四个数 $3^j k+1$（$j=0,1,2,3$）同时为素数时对参数 $k$ 的限制。除 $k=4$ 外，$k$ 必须属于模 $10$ 的零剩余类。"
         }
       },
+      "review": {
+        "boundary_cases": "At k=0 all four values are 1. At k=4 they are 5, 13, 37 and 109, so the first term is in the qualifying set and satisfies the equality branch.",
+        "correspondence": {
+          "conclusion": "Every qualifying k equals 4 or is divisible by 10, with 10 as the divisor in the second disjunct.",
+          "correspondence": "A positive k satisfies the four predicates exactly when it belongs to the sequence. Its first term is 4, so the disjunction is equivalent to divisibility for every term after that first term.",
+          "definitions": "The NAME specifies simultaneous primality of the four powers-of-three scalings plus one. The first displayed term is 4.",
+          "hypotheses": "The Lean proposition quantifies over positive naturals and requires four simultaneous Nat.Prime hypotheses on the same k.",
+          "reviewer": "site-review-HTh_SVVUQFd8esBOcPgk2KjxkdC1xE_LBDtkezlVrX0",
+          "scope": "The target covers the single Dale conjecture at the March 26, 2015 COMMENTS entry. Its source is OEIS A112041.",
+          "source_statement": "The OEIS COMMENTS entry by Harvey P. Dale asserts that all terms except the first are multiples of 10."
+        },
+        "dependencies": "The frozen target imports Mathlib and uses natural arithmetic, primality and divisibility. The sequence name, first displayed term and EXAMPLE identify the hypotheses and exception.",
+        "domains": "The parameter k is a positive integer. The Lean binder of type Nat with the guard 0 < k expresses this domain.",
+        "evidence": {
+          "audit_sha256": "8ea8771420151db3d35be937fecea458bb62618bcfb31d79590e2ebcc203ca3e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "03d210b48de9d4ee6e283e41c75fe4db78f2cd41b8b3f0356196216ae95a7609"
+        },
+        "nonvacuity": "OEIS displays k=4 first and verifies its four prime values in EXAMPLE. The full conjunction therefore has a positive witness.",
+        "preparer": "site-publication-6f2d94a4ebcca7e735cfdb657163a27a045a8640",
+        "reviewer": "site-review-HTh_SVVUQFd8esBOcPgk2KjxkdC1xE_LBDtkezlVrX0",
+        "source_sha256": "0b08e84a7353abafe3c44fad0ebb6be0104a9ae119fbab32363b5111ee92a53e",
+        "target_digest": "c2df145f28238ca552f074635896393faa0942e88b2ffb06dfdf93919289d0b5"
+      },
       "source": {
         "authors": [
           "Harvey P. Dale"
@@ -34,7 +58,7 @@
         "revision": "6f2d94a4ebcca7e735cfdb657163a27a045a8640",
         "sha256": "0b08e84a7353abafe3c44fad0ebb6be0104a9ae119fbab32363b5111ee92a53e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "c2df145f28238ca552f074635896393faa0942e88b2ffb06dfdf93919289d0b5"
     }
   }
