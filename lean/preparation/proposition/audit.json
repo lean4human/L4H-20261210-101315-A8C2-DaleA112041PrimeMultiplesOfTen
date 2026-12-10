@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The guard excludes k=0. At k=0 all four expressions are 1, which also fails the OEIS prime conditions.",
+      "clause": "positive_domain",
+      "conclusion": "For each eligible positive k, the divisibility conclusion or the first-term exception concerns that same k.",
+      "definitions": "Nat together with 0 < k is exactly the positive-integer domain of the frozen English statement and the Chinese publication text.",
+      "dependencies": "The domain correspondence uses the natural-number binder and strict order in Target.lean. OEIS NAME supplies the sequence definition.",
+      "hypotheses": "The positivity guard applies to the same k as the four prime predicates. The latter predicates are the next premise of the target.",
+      "nonvacuity": "The OEIS example and displayed initial terms supply k=4 as an eligible positive witness with four prime values.",
+      "quantifiers": "The single binder ranges over every natural k, and the first implication restricts it to k satisfying 0 < k.",
+      "scope_and_credit": "Pierre CAMI is credited as the sequence entry author. Harvey P. Dale is credited for the universal claim about its terms.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A positive k that fails any single prime condition lies outside the qualifying set. The first term 4 satisfies every conjunct.",
+      "clause": "four_prime_values",
+      "conclusion": "The four conditions establish membership in the sequence for positive k and are grouped on the premise side of the implication.",
+      "definitions": "Each Nat.Prime is ordinary primality of a natural. The coefficients 1, 3, 9 and 27 and the constant 1 match OEIS NAME.",
+      "dependencies": "This clause uses Mathlib Nat.Prime, natural arithmetic and conjunction. Its coefficients are given directly by the OEIS NAME.",
+      "hypotheses": "The conjunction requires all four of k+1, 3k+1, 9k+1 and 27k+1 to be prime, with the same k in each expression.",
+      "nonvacuity": "At k=4 the four values are 5, 13, 37 and 109, all prime as stated in the OEIS EXAMPLE and the frozen README.",
+      "quantifiers": "The four prime conditions apply simultaneously to the single arbitrary positive k fixed by the universal binder.",
+      "scope_and_credit": "The four-value definition is from the sequence entered by CAMI. Dale’s comment gives the divisibility property for that sequence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equality branch covers k=4 although 10 does not divide 4. At every other term the right branch requires 10 to divide k.",
+      "clause": "divisibility_with_first_term_exception",
+      "conclusion": "For qualifying k, the disjunction k = 4 or 10 divides k expresses exactly that each term after the first is a multiple of 10.",
+      "definitions": "The displayed OEIS sequence begins with 4. In Lean the left disjunct is equality to 4 and the right disjunct is natural divisibility by 10.",
+      "dependencies": "The exception uses the first displayed term and its EXAMPLE. The target expresses the COMMENTS claim using equality, disjunction and natural divisibility.",
+      "hypotheses": "Positivity and all four prime conditions supply the domain for the disjunction. For a qualifying k other than 4 only the divisibility branch can apply.",
+      "nonvacuity": "The first term is witnessed by the four prime values in EXAMPLE. The displayed next term is 60, which is eligible and divisible by 10.",
+      "quantifiers": "The conclusion is required for every positive k meeting the conjunction of prime conditions, including the first such term.",
+      "scope_and_credit": "Harvey P. Dale posed the conjecture in the dated OEIS comment. The pinned TrureTuring result proves this full implication.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "03d210b48de9d4ee6e283e41c75fe4db78f2cd41b8b3f0356196216ae95a7609",
+  "repository": "lean4human/L4H-20261210-101315-A8C2-DaleA112041PrimeMultiplesOfTen",
+  "reviewer_operation": "site-review-HTh_SVVUQFd8esBOcPgk2KjxkdC1xE_LBDtkezlVrX0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "OEIS A112041 names the four prime expressions, displays 4 as the first term, and verifies its primality data in EXAMPLE. Dale’s sole COMMENTS conjecture applies to every later term. The frozen target contains the positive-natural domain, all four prime premises, the exact first-term exception and the required divisibility by 10. The CROSSREFS entries A112042 and A112043 identify separate sequences with additional primality conditions.",
+  "source_digest": "0b08e84a7353abafe3c44fad0ebb6be0104a9ae119fbab32363b5111ee92a53e",
+  "target_id": "proposition"
+}
