@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-101315-A8C2-DaleA112041PrimeMultiplesOfTen",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $k$ be a positive integer such that $k+1$, $3k+1$, $9k+1$, and $27k+1$ are all prime. Prove that $k=4$ or $10\\mid k$.",
+          "title": "Dale’s divisibility-by-10 conjecture for OEIS A112041",
+          "value": "The conjecture restricts the common parameter $k$ of the four primes $3^j k+1$ for $j=0,1,2,3$ to the zero residue class modulo $10$, with the exception $k=4$."
+        },
+        "zh": {
+          "statement": "设 $k$ 为正整数，且 $k+1$、$3k+1$、$9k+1$ 和 $27k+1$ 均为素数。证明 $k=4$ 或 $10\\mid k$。",
+          "title": "OEIS A112041 的 Dale 猜想（除首项外均为 10 的倍数）",
+          "value": "猜想给出了四个数 $3^j k+1$（$j=0,1,2,3$）同时为素数时对参数 $k$ 的限制。除 $k=4$ 外，$k$ 必须属于模 $10$ 的零剩余类。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Harvey P. Dale"
+        ],
+        "locator": "COMMENTS (%C), Harvey P. Dale, March 26, 2015. “Conjecture: all terms except the first are multiples of 10.” NAME (%N) defines the sequence, and the displayed terms and EXAMPLE (%e) locate the first term 4.",
+        "path": "README.md",
+        "prior_credit": "Harvey P. Dale posed the conjecture in the March 26, 2015 OEIS comment. TrureTuring proves the implication for every positive integer k in the Lean declaration D5.S3.Arith.Congruence.DaleTripleScalingPrimeMultiplesOfTen.result at revision 1161e97e2525bf5f234321685d4420c8c52f30a4.",
+        "revision": "6f2d94a4ebcca7e735cfdb657163a27a045a8640",
+        "sha256": "0b08e84a7353abafe3c44fad0ebb6be0104a9ae119fbab32363b5111ee92a53e"
+      },
+      "state": "preparing",
+      "target_digest": "c2df145f28238ca552f074635896393faa0942e88b2ffb06dfdf93919289d0b5"
+    }
+  }
 }
